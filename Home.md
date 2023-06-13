@@ -29,5 +29,5 @@ Tag Collector automates the entire tag collection system, making it easy and app
 Tag Collector benefits truck drivers by streamlining the tag collection process, allowing them to digitally submit handwritten tags effortlessly. This saves them time and effort compared to the traditional physical mailing method. 
 
 #### Why Is This Solution Better For Brokers?
-Tag collector eliminates the manual data entry process for brokers. By the end of the month, brokers will receive a comprehensive list of trucking tags without any effort on their part, ensuring accuracy and saving them valuable time and resources.
+Tag collector eliminates the manual data entry process for brokers. By the end of the month, brokers will receive a comprehensive list of trucking tags without any effort on their part, ensuring accuracy and saving them valuable time.
 
