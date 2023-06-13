@@ -6,7 +6,7 @@ Tag Collector is an innovative app that leverages AWS services to automate the c
 
 ## **What Is The Current System For Collecting Trucking Tags?**
 
-The current tag collecting process involves truck drivers generating hand-written tags summarizing their workday. These physical tags are then mailed to brokers who manually input the data into a digital format for further processing and billing.
+The current tag collecting process involves truck drivers generating hand-written tags summarizing their workday. These physical tags are then physically mailed to brokers who manually input the data into a digital format for further processing and billing.
 
 ![old_method_collection_chart](https://github.com/Dylan-Miller1/Tag-Collector/assets/134555676/379aec8d-a0f6-474b-b9b3-b46f20e18620)
 
