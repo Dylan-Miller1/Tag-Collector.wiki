@@ -1,0 +1,18 @@
+# Tag Collector
+Tag Collector is an innovative app that leverages AWS services to automate the conversion of hand-written trucking tags into a digital format for brokers. By employing AI and machine learning technologies, the app intelligently extracts relevant information from tag images, such as location, hours, and tag numbers. With the generated CSV file containing all the crucial data and links to hosted tag images, brokers can effortlessly collect and manage tag information, enhancing operational efficiency and accuracy.
+
+## What Is The Current System For Collecting Tags?
+
+The current tag collecting process involves truck drivers generating hand-written tags summarizing their workday. These physical tags are then mailed to brokers who manually input the data into a digital format for further processing and billing. The current tag collecting process, while commonly practiced, is inefficient due to the manual handling of physical tags, the need for manual data entry by brokers, and the potential for delays and errors in the overall data processing and billing workflow.
+
+![old_tag_collection_process](https://github.com/Dylan-Miller1/Tag-Collector/assets/134555676/a43e324c-aac7-4419-9491-6f72ebf5cefc)
+
+## Analyzing The Problem
+
+### Why Is This A Pain Point For Both Trucker Drivers and Brokers?
+The current tag collecting process is flawed due to its manual and time-consuming nature, involving physical tag handling, mailing, and manual data entry. These inefficiencies result in delays, errors, and hinder the effective management of trucking tag data for both truckers and brokers.
+
+### Why Is This System Still In Place?
+The old tag collecting process is still in place primarily because of truck drivers' resistance to change and the absence of a convenient and approachable alternative. Despite its limitations, the use of hand-written tags persists as they are the most convenient and familiar method for truck drivers to document their workday information.
+
+## 
