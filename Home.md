@@ -32,5 +32,5 @@ Tag Collector benefits truck drivers by streamlining the tag collection process,
 Tag collector eliminates the manual data entry process for brokers. By the end of the month, brokers will receive a comprehensive list of trucking tags without any effort on their part, ensuring accuracy and saving them valuable time.
 
 ## Current Progress
-Tag Tracker is currently in the planning phase and getting ready to dive into the development soon. I am working on finalizing the project requirements and creating the system architecture. Excited to start bringing this app to life!
+Tag Tracker is currently in the planning phase and is getting ready to dive into the development soon. I am working on finalizing the project requirements and creating the system architecture. Excited to start bringing this app to life!
 
